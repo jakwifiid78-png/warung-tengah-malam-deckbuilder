@@ -1,5 +1,9 @@
 # 🍜 Warung Tengah Malam — Roguelike Deckbuilder
 
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/jakwifiid78-png/warung-tengah-malam-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/jakwifiid78-png/warung-tengah-malam-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+
 [![make.fun contest](https://img.shields.io/badge/make.fun-best--roguelike--deckbuilder--game--20261212--1600-ffb703)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
 [![GitHub repo](https://img.shields.io/badge/GitHub-jakwifiid78--png%2Fwarung--tengah--malam--deckbuilder-181717?logo=github)](https://github.com/jakwifiid78-png/warung-tengah-malam-deckbuilder)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
